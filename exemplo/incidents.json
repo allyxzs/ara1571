@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "name": "Oil sheen below the bridge",
+      "kind": "pollution",
+      "level": 5,
+      "status": "draft",
+      "evidence": 4
+    },
+    {
+      "name": "Clearing on the north bank",
+      "kind": "deforestation",
+      "level": 5,
+      "status": "filed",
+      "evidence": 6
+    },
+    {
+      "name": "Construction debris in stream",
+      "kind": "waste",
+      "level": 3,
+      "status": "filed",
+      "evidence": 2
+    },
+    {
+      "name": "Foam at the water intake",
+      "kind": "water",
+      "level": 4,
+      "status": "draft",
+      "evidence": 0
+    },
+    {
+      "name": "Night noise from the depot",
+      "kind": "noise",
+      "level": 2,
+      "status": "answered",
+      "evidence": 3
+    },
+    {
+      "name": "Sewage smell at the culvert",
+      "kind": "pollution",
+      "level": 4,
+      "status": "filed",
+      "evidence": 1
+    }
+  ]
+}
